@@ -1,6 +1,6 @@
 cask "consort" do
-  version "1.9.12"
-  sha256 "6bb7b2a6fc1caec699cdabd07b8fb4c182b7b2b99fe1fa6b51e076db2c1d7ef8"
+  version "1.9.14"
+  sha256 "6de4f080833e6ff99b3550a442168fd4f89a3f396c0aa0dc85faa1724b105187"
 
   url "https://downloads.consortaudio.com/consort/Consort-#{version}.dmg"
   name "Consort"
