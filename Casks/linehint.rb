@@ -1,6 +1,6 @@
 cask "linehint" do
-  version "1.0.2"
-  sha256 "22e69faf9454bc854093a38af715fbc242b262898287307c7c45473d1f8df619"
+  version "1.0.3"
+  sha256 "823f98d15d5e53ab4f7b879b71155f7c2fd141450860ad9c7fe18582fef1eb1e"
 
   url "https://downloads.consortaudio.com/linehint/Linehint-#{version}.dmg"
   name "Linehint"
