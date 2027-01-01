@@ -1,6 +1,6 @@
 cask "keystem" do
-  version "1.0.2"
-  sha256 "9cb80fdee75221ee27cef7ec63d90f04b1ba44f85b1f5ec23112eae6d60fc766"
+  version "1.0.4"
+  sha256 "04d7793f2d4b2198f19c0d7c744545de5041d4775fe7f2c86a29ccc4ed7b1a3c"
 
   url "https://downloads.consortaudio.com/keystem/Keystem-#{version}.dmg"
   name "Keystem"

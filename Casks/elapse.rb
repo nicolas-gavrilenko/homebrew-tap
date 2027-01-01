@@ -1,6 +1,6 @@
 cask "elapse" do
-  version "1.0.6"
-  sha256 "e32945c8bb3189d60d78c4cbbed75425081a0b3bc75e45c247fbc7d2aaff0903"
+  version "1.1.1"
+  sha256 "e105e7aba22fb43863aef640133a836c6374ba977eab822e9dc90acd2ce86c87"
 
   url "https://downloads.consortaudio.com/elapse/Elapse-#{version}.dmg"
   name "Elapse"

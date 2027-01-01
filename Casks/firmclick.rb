@@ -1,6 +1,6 @@
 cask "firmclick" do
-  version "1.0.0-beta.3"
-  sha256 "278de05a4bf0ce5bfbcf53e89d5a2a03b2b757267485f1205467da3677cb50c5"
+  version "1.0.0-beta.5"
+  sha256 "1fa2842e1f71edbb88f30b15ff58cb100e0758af6bc649d01928555e66fe9c59"
 
   url "https://downloads.consortaudio.com/firmclick/Firmclick-#{version}.dmg"
   name "Firmclick"

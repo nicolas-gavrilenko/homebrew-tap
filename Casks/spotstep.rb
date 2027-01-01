@@ -1,6 +1,6 @@
 cask "spotstep" do
-  version "1.0.2"
-  sha256 "5501e1b49b8f781bbeb52a27fc060bdfbc5af8fbe75b2d43dd515353c82aa9d4"
+  version "1.1.1"
+  sha256 "eb9bc2c461069dbe280b226cb2bae4db142e1326efe81751e1c5e1e52e5348f4"
 
   url "https://downloads.consortaudio.com/spotstep/Spotstep-#{version}.dmg"
   name "Spotstep"

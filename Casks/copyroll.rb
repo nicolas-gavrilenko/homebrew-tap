@@ -1,6 +1,6 @@
 cask "copyroll" do
-  version "1.0.2"
-  sha256 "f9f1d9c18ef0a21d8eabf156ad7a68eed989b9c1b268917b0b2623c5bb2be9fe"
+  version "1.1.1"
+  sha256 "887ff00c53eea75fee92745b21d778f4bfa1108cad6974392301ca5d54f8d09b"
 
   url "https://downloads.consortaudio.com/copyroll/Copyroll-#{version}.dmg"
   name "Copyroll"

@@ -1,6 +1,6 @@
 cask "toprail" do
-  version "1.0.3"
-  sha256 "9bebda649f3e9bbbdacff6a96ce057dfdc1287c62f577fda9c6e8ab340c0c89b"
+  version "1.0.5"
+  sha256 "80a902133fa499eaecc31df5e952af5ea302a9a8b250f09261e15a4853e94167"
 
   url "https://downloads.consortaudio.com/toprail/Toprail-#{version}.dmg"
   name "Toprail"

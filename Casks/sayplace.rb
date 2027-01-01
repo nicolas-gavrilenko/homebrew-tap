@@ -1,6 +1,6 @@
 cask "sayplace" do
-  version "1.0.0-beta.4"
-  sha256 "8fc1b8f3f6de41b144c7630b2e3ad90d824e24c014e50da1a2467764a9c80086"
+  version "1.0.0-beta.6"
+  sha256 "b135f39453bd183f8ffb523b9a27da717ef0f6160601ed3548d10c66f93062c3"
 
   url "https://downloads.consortaudio.com/sayplace/Sayplace-#{version}.dmg"
   name "Sayplace"

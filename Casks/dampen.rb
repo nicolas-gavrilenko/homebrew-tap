@@ -1,6 +1,6 @@
 cask "dampen" do
-  version "1.0.3"
-  sha256 "038b6ec59a6573971c3fe70826fb4afdb189fa9af6e2a23bea8ac0d82c7bba2e"
+  version "1.1.1"
+  sha256 "35f5bf316f20f1e57fbba62dd789e685e8e681160dfe6ab2dcd40f608b779317"
 
   url "https://downloads.consortaudio.com/dampen/Dampen-#{version}.dmg"
   name "Dampen"
